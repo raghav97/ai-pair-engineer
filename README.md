@@ -37,10 +37,10 @@ It analyzes code changes across multiple dimensions:
 ```mermaid
 flowchart TB
 
-Dev[👨‍💻 Developer] --> PR[GitHub Pull Request]
+Dev[Developer] --> PR[GitHub Pull Request]
 
 PR --> WH[Webhook Listener]
-WH --> API[Backend Service (FastAPI / Streamlit)]
+WH --> API[Backend Service FastAPI Streamlit]
 
 API --> DIFF[GitHub Diff Fetcher]
 DIFF --> CONTEXT[Context Builder]
@@ -59,7 +59,7 @@ RISK --> AGG
 
 AGG --> OUTPUT[Structured Engineering Report]
 
-OUTPUT --> UI[Streamlit UI / PR Comment Bot]
+OUTPUT --> UI[Streamlit UI PR Bot]
 ```
 
 ---
